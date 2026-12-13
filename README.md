@@ -1,6 +1,6 @@
 # Free AI resources
 
-Free giveaways from my YouTube videos (**Rushi Shukla, @rushishukla**). Each one is tested before it goes up.
+Free giveaways from my YouTube videos (**Rushi Shukla, @rushi-shukla-ai** · [youtube.com/@rushi-shukla-ai](https://www.youtube.com/@rushi-shukla-ai)). Each one is tested before it goes up.
 No sign-up and no email: open a folder and download the zip.
 
 | # | Giveaway | From the video about | What you get |
