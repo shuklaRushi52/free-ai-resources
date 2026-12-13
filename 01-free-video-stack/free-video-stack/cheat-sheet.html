@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Free Video Stack - cheat sheet</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 297mm; height: 210mm; }
+  body {
+    background: radial-gradient(120% 90% at 78% 8%, #2A2440 0%, #17152A 38%, #0D101C 72%, #121014 100%);
+    color: #EDE3D3; font-family: "Inter", "Segoe UI", system-ui, sans-serif; font-size: 9.6pt; line-height: 1.32;
+    padding: 11mm 13mm 9mm; display: flex; flex-direction: column; gap: 5mm;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 10mm; }
+  h1 { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 34pt; line-height: .95; letter-spacing: .5px; text-transform: uppercase; color: #fff; }
+  h1 span { color: #22D3EE; }
+  .sub { color: #B9B2C9; font-size: 10.5pt; margin-top: 2mm; }
+  .ask { border: 1px solid #22D3EE66; border-radius: 3mm; padding: 3mm 4mm; max-width: 98mm; background: #0D101Ccc; }
+  .ask b { color: #22D3EE; font-weight: 700; display: block; font-size: 8pt; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 1mm; }
+  code, .cmd { font-family: "JetBrains Mono", Consolas, monospace; font-size: 8.4pt; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 7.6pt; letter-spacing: 1.3px; text-transform: uppercase; color: #8F88A6; font-weight: 600; padding: 0 3mm 1.6mm 0; border-bottom: 1px solid #2E2A44; }
+  td { padding: 2.05mm 3mm 2.05mm 0; border-bottom: 1px solid #221F33; vertical-align: top; }
+  td.n { font-family: "Anton", Impact, sans-serif; font-size: 15pt; color: #22D3EE; width: 9mm; line-height: 1; }
+  td.t { font-weight: 700; color: #fff; width: 44mm; }
+  td.t small { display: block; font-weight: 400; color: #8F88A6; font-size: 7.6pt; }
+  td.d { width: 70mm; }
+  td.l { width: 40mm; font-size: 8.4pt; }
+  td.a { color: #DCE9EC; }
+  .warn { color: #F2C14E; }
+  footer { margin-top: auto; display: flex; justify-content: space-between; gap: 8mm; color: #8F88A6; font-size: 8pt; border-top: 1px solid #2E2A44; padding-top: 2.4mm; }
+  footer b { color: #EDE3D3; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Free Video Stack <span>/ 10 repos</span></h1>
+      <p class="sub">Free, open-source tools that run on your own computer. Claude installs and runs them; you just ask.</p>
+    </div>
+    <div class="ask"><b>Start here (in Claude Code)</b><span class="cmd">set up my free video stack</span><br>Claude checks what you have, then installs the rest after you say yes.</div>
+  </header>
+
+  <table>
+    <thead><tr><th></th><th>Tool</th><th>What it does</th><th>Licence</th><th>Ask Claude</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td class="t">faster-whisper<small>SYSTRAN</small></td><td class="d">Word-level transcript; finds retakes, stumbles and long pauses</td><td class="l">MIT</td><td class="a">"Make a cut list for today.mp4. Don't cut anything yet."</td></tr>
+      <tr><td class="n">2</td><td class="t">DeepFilterNet<small>Rikorose</small></td><td class="d">Removes fan, hum and room noise; keeps your real voice</td><td class="l">MIT / Apache-2.0</td><td class="a">"Clean the voice in this clip and give me before/after WAVs."</td></tr>
+      <tr><td class="n">3</td><td class="t">Playwright<small>Microsoft</small></td><td class="d">Crisp screenshots and smooth scrolls of real web pages for B-roll</td><td class="l">Apache-2.0</td><td class="a">"Take a dark-mode 1920x1080 screenshot of this GitHub page."</td></tr>
+      <tr><td class="n">4</td><td class="t">HyperFrames<small>HeyGen</small></td><td class="d">Motion graphics written as web pages (HTML + CSS + GSAP)</td><td class="l">Apache-2.0</td><td class="a">"Make a 4-second animated title card that says …"</td></tr>
+      <tr><td class="n">5</td><td class="t">Remotion<small>remotion.dev</small></td><td class="d">Frame-perfect React graphics; quick still previews</td><td class="l warn">Free up to 3-person companies</td><td class="a">"Render a still preview of frame 45 before the full render."</td></tr>
+      <tr><td class="n">6</td><td class="t">RobustVideoMatting<small>PeterL1n</small></td><td class="d">Cuts you out of every frame, no green screen: blur, new room, text behind you</td><td class="l">GPL-3.0 (fine as a tool)</td><td class="a">"Make a matte of me and blur the background. Test 4 seconds first."</td></tr>
+      <tr><td class="n">7</td><td class="t">IOPaint (LaMa)<small>archived, still works</small></td><td class="d">Empty "clean plate" of your room; removes objects you don't want</td><td class="l">Apache-2.0</td><td class="a">"Make a clean plate of my room and remove the box on the shelf."</td></tr>
+      <tr><td class="n">8</td><td class="t">Video-Depth-Anything<small>Small model</small></td><td class="d">Depth map, so a phone shot gets a real slider / push-in move</td><td class="l warn">Small: Apache-2.0 · Base/Large: non-commercial</td><td class="a">"Make a slow push-in from this frame using depth."</td></tr>
+      <tr><td class="n">9</td><td class="t">MediaPipe<small>Google</small></td><td class="d">Finds your face and skin: gentle fill light, less shine; no reshaping</td><td class="l">Apache-2.0</td><td class="a">"Light only my face a little and show me a before/after."</td></tr>
+      <tr><td class="n">10</td><td class="t">rembg<small>danielgatis</small></td><td class="d">Hair-level cut-out of you for thumbnails</td><td class="l">MIT</td><td class="a">"Cut me out of the frame at 0:42 for a thumbnail."</td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <span><b>+ FFmpeg</b> holds it all together: convert, cut, join, mix, loudness to -14 LUFS.</span>
+    <span><b>Plan first:</b> ask for an edit plan, approve it, then render in sections.</span>
+    <span>Licences checked Dec 2026; re-check before commercial use.</span>
+  </footer>
+</body>
+</html>
