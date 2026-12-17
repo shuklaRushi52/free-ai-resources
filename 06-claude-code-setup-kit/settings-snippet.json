@@ -1,0 +1,11 @@
+{
+  "cleanupPeriodDays": 365,
+  "permissions": {
+    "deny": [
+      "Bash(git push *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)"
+    ]
+  }
+}
