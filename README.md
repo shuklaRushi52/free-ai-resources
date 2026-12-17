@@ -10,6 +10,7 @@ No sign-up and no email: open a folder and download the zip.
 | 03 | [Same-Prompt Model Test Kit](03-same-prompt-model-test-kit/) | GPT-6.3 Astra vs Opus 5.5 on the same 4 jobs | The 4 prompts from the video with a judging checklist, plus a receipt calculator that prices every run and keeps the score |
 | 04 | [ChatGPT Skydive Cheat Sheet](04-skydive-cheat-sheet/) | ChatGPT Skydive tested on 3 real jobs | A one-page PDF: do you have it, how to start/stop/take over, weekly hours per plan, privacy, speed, and where each demo is in OpenAI's livestream |
 | 05 | [Cursor Twin Kit](05-cursor-twin-kit/) | Your 3D twin that follows the cursor | The 8 prompts (Gemini → Kling → Claude), a photo checklist, the 3 fixes, and a tested website template: drop in your clip and publish |
+| 06 | [Claude Code Setup Kit](06-claude-code-setup-kit/) | 30 Claude Code tricks, proven on my own setup | A starter CLAUDE.md (rules with reasons), a settings snippet with deny rules, a session-handoff skill, and every prompt line from the video |
 
 ## How to download
 
