@@ -1,4 +1,4 @@
-# 12 · Claude × HighLevel starter pack
+# 14 · Claude × HighLevel starter pack
 
 From the Short about **running your HighLevel CRM by just telling Claude what you want** (Rushi Shukla, [@rushi-shukla-ai](https://www.youtube.com/@rushi-shukla-ai)).
 
