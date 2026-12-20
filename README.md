@@ -19,7 +19,7 @@ No sign-up and no email: open a folder and download the zip.
 | 12 | [Before-You-Buy Check](12-before-you-buy-check/) | Claude reads Reddit, X and YouTube with Agent Reach before you buy | A prompt that has Claude find what real owners complain about, with every claim linked to the exact comment or timestamp, plus the 5-minute Agent Reach setup |
 | 13 | [Video Effect Prompts](13-video-effect-prompts/) | Is GPT-6.3 Astra worth the hype for video effects? | 5 copy-paste prompts (Claude Code and Astra versions) for a comet trail, recolour on the move, an X-ray window, a mood face-mesh and writing in the air with your finger |
 | 14 | [Claude × HighLevel Starter Pack](14-claude-highlevel-team/) | Running your HighLevel CRM by just telling Claude what you want | Both ways to connect Claude to HighLevel (Claude app or one Claude Code command), house rules that make Claude preview every change, and 12 copy-paste prompts: follow-up emails, a week of posts, tagging leads and more |
-| 17 | [MiniMax H3 Setup Sheet](17-minimax-h3-setup-sheet/) | Run the free MiniMax H3 video model on your own PC | Which route fits your graphics card, one-click install with Pinokio, how much VRAM you need, settings to start with, prompts that give you sound, and out-of-memory fixes |
+| 16 | [Voicebox Setup Guide (Windows)](16-voicebox-setup/) | This free app copies your voice from 3 seconds of audio | Install, a 20-second script to read for a clean clone, which engine to pick (English, 23 languages, no GPU), hold-to-talk dictation, and how to give Claude Code your voice |
 
 ## How to download
 
