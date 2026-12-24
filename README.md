@@ -22,6 +22,7 @@ No sign-up and no email: open a folder and download the zip.
 | 16 | [Voicebox Setup Guide (Windows)](16-voicebox-setup/) | This free app copies your voice from 3 seconds of audio | Install, a 20-second script to read for a clean clone, which engine to pick (English, 23 languages, no GPU), hold-to-talk dictation, and how to give Claude Code your voice |
 | 17 | [MiniMax H3 Setup Sheet](17-minimax-h3-setup-sheet/) | Run the free MiniMax H3 video model on your own PC | Which route fits your graphics card, one-click install with Pinokio, how much VRAM you need, settings to start with, prompts that give you sound, and out-of-memory fixes |
 | 18 | [Claude Motion Brief](18-claude-motion-brief/) | The one rule for better Claude motion graphics | A fill-in-the-blanks brief (references, brand, the one message, scene by scene), a prompt that has Claude write the brief for you after 6 quick questions, and lines for asking for changes without rerolling |
+| 19 | [Cameo Studio Kit](19-cameo-studio-kit/) | Turn yourself into any hero, or put yourself in a scene with any star | The real prompts behind all six heroes in This or That with the Avengers, all 18 question cards plus a page to make your own, a step-by-step sheet, the two Claude Code skills behind every clip, cameo prompts for any star, and a cost sheet |
 
 ## How to download
 
