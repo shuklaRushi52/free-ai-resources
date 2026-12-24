@@ -1,0 +1,49 @@
+{
+  "title": "Dinner with two football legends (and one gatecrasher)",
+  "slug": "dinner-with-legends",
+  "format": "9:16",
+  "mood": "feel-good surprise, cosy evening",
+  "target_seconds": 24,
+  "budget_usd": 8,
+  "user_photo": "me.jpg",
+  "cast": [
+    {"id": "me", "name": "Me", "kind": "self", "voice": "own-recording"},
+    {"id": "messi", "name": "Lionel Messi", "kind": "public",
+     "ref_photo": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Lionel_Messi_20180626.jpg",
+     "voice": "none (laughs only, Kling's own sound)"},
+    {"id": "ronaldo", "name": "Cristiano Ronaldo", "kind": "public",
+     "ref_photo": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
+     "voice": "native (warm, confident, Portuguese accent, described in the prompt)"},
+    {"id": "doom", "name": "Doctor Doom", "kind": "fictional",
+     "look": "polished dark-steel mask, deep green hood and cloak, steel gauntlets, a real movie costume",
+     "voice": "native (deep, slow, metallic, described in the prompt)"}
+  ],
+  "locations": {
+    "flat": {"look": "a modern flat at night: wooden dining table with plates and candles, bookshelf, a plant, a big window with city lights",
+             "light": "one soft warm lamp from the front left, cool city glow from the window on the right, low contrast, no studio lights",
+             "ambience": "quiet room tone, cutlery, distant city"}
+  },
+  "keyframes": [
+    {"id": "K0", "location": "flat", "in_frame": ["me"], "made_by": "image-edit",
+     "note": "location master: my photo, only the room changed (fix 1); my real face pasted back (fix 3)"},
+    {"id": "K1", "location": "flat", "in_frame": ["me", "messi"], "made_by": "image-edit", "from": "K0",
+     "note": "Messi added from his real photo, room light written into the same edit (fix 4), face paste (fix 3)"},
+    {"id": "K2", "location": "flat", "in_frame": ["me", "messi", "ronaldo"], "made_by": "image-edit", "from": "K1",
+     "note": "Ronaldo added the same way, one star per edit"},
+    {"id": "K3", "location": "flat", "in_frame": ["me", "messi", "ronaldo", "doom"], "made_by": "image-edit", "from": "K2",
+     "note": "Doom in the doorway behind; if the picture engine refuses him, switch engine (qwen), never reword"}
+  ],
+  "scenes": [
+    {"id": "s1", "location": "flat", "cast": ["me", "messi"], "duration": 6, "start": "K0", "end": "K1",
+     "action": "I wait at the table; Messi walks in from the right, we high-five and he sits beside me",
+     "line": {"by": "me", "text": "Oh. They're here."}},
+    {"id": "s2", "location": "flat", "cast": ["me", "messi", "ronaldo"], "duration": 6, "start": "K1", "end": "K2",
+     "join": "continuous", "action": "Ronaldo walks in from the left, high-fives me, leans in beside us"},
+    {"id": "s3", "location": "flat", "cast": ["me", "messi", "ronaldo"], "duration": 6, "start": "K2",
+     "join": "continuous", "action": "standing beside me: all three laugh, glance at each other, breathe, shift weight (start picture only, fix 6)"},
+    {"id": "s4", "location": "flat", "cast": ["me", "messi", "ronaldo", "doom"], "duration": 6, "start": "K2", "end": "K3",
+     "join": "cut", "transition": "hard", "action": "Doom steps into the doorway behind us; we all turn, then laugh",
+     "line": {"by": "doom", "text": "Doom was not invited."}}
+  ],
+  "music": {"choice": null, "options": ["three mood-matched free tracks + none, rendered as separate versions"]}
+}
