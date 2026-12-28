@@ -23,11 +23,12 @@ No sign-up and no email: open a folder and download the zip.
 | 17 | [MiniMax H3 Setup Sheet](17-minimax-h3-setup-sheet/) | Run the free MiniMax H3 video model on your own PC | Which route fits your graphics card, one-click install with Pinokio, how much VRAM you need, settings to start with, prompts that give you sound, and out-of-memory fixes |
 | 18 | [Claude Motion Brief](18-claude-motion-brief/) | The one rule for better Claude motion graphics | A fill-in-the-blanks brief (references, brand, the one message, scene by scene), a prompt that has Claude write the brief for you after 6 quick questions, and lines for asking for changes without rerolling |
 | 19 | [Cameo Studio Kit](19-cameo-studio-kit/) | Turn yourself into any hero, or put yourself in a scene with any star | The real prompts behind all six heroes in This or That with the Avengers, all 18 question cards plus a page to make your own, a step-by-step sheet, the two Claude Code skills behind every clip, cameo prompts for any star, and a cost sheet |
+| 22 | [Sector GP Unity Kit](22-sector-gp-unity/) | The F1 game I built for my laptop with AI | The full Unity project (20 drivers, 10 teams, 24 circuits, damage that changes how the car drives) and the three prompts that build it on your PC with Claude Code or Codex |
 
 ## How to download
 
 1. Click a giveaway above.
-2. Click the `.zip` file, then click the **Download raw file** button (the down-arrow at the top right of the file).
+2. Click the `.zip` file, then click the **Download raw file** button (the down-arrow at the top right of the file). For the Sector GP Unity Kit, use the download link in its README instead.
 3. Unzip it and follow the README inside.
 
 Free to use and share.
