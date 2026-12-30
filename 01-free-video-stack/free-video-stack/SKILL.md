@@ -9,7 +9,8 @@ description: >-
   "blur my background", "replace my background", "put text behind me", "cut me out without a green screen",
   "clean plate", "remove an object from my room", "depth push-in", "slider shot", "light my face",
   "touch up my face", "thumbnail cut-out", "screenshot this page for B-roll", "make a motion graphic",
-  "Remotion still", "convert my phone video", or "edit this video for YouTube".
+  "Remotion still", "convert my phone video", or "edit this video for YouTube". Also for the prompts in
+  ten-prompts.md, such as "find my fumbles" or "put every word on screen".
 ---
 
 # Free Video Stack
@@ -34,6 +35,9 @@ user's own computer. Everything here is free to use; check [LICENSES.md](LICENSE
 
 Exact commands: [reference/recipes.md](reference/recipes.md). Installs: [reference/install.md](reference/install.md).
 Every error already hit while building this, with the fix: [reference/gotchas.md](reference/gotchas.md).
+
+**The ten prompts from the video** are in [ten-prompts.md](ten-prompts.md), with the tool behind each one. When the
+user pastes one, do that job on the video they name. If they ask for "the ten prompts", show them that file.
 
 ## Where things live
 
@@ -85,6 +89,8 @@ On a Mac, follow the Mac steps and say they come from the official docs.
 | "light my face", "touch up", "less shine" | recipe 9: `touchup.py --duration 5 --compare cmp.mp4` first |
 | "thumbnail cut-out", "remove background from this photo" | recipe 10: `cutout.py` |
 | "convert my phone video", "it plays sideways" | recipe 0: conform upright with FFmpeg |
+| "put every word on screen exactly when I say it", "add captions" | recipe 1 for the word times, then recipe 5 (Remotion) to place each word. Ask the user to check the names |
+| "put it all together and give me the final video" | section 3, steps 3 to 5, with the pieces already made |
 
 Rules for every job:
 - Never overwrite the user's original files. Write to a sibling folder such as `edit/`.
