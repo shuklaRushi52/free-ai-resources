@@ -24,6 +24,7 @@ No sign-up and no email: open a folder and download the zip.
 | 18 | [Claude Motion Brief](18-claude-motion-brief/) | The one rule for better Claude motion graphics | A fill-in-the-blanks brief (references, brand, the one message, scene by scene), a prompt that has Claude write the brief for you after 6 quick questions, and lines for asking for changes without rerolling |
 | 19 | [Cameo Studio Kit](19-cameo-studio-kit/) | Turn yourself into any hero, or put yourself in a scene with any star | The real prompts behind all six heroes in This or That with the Avengers, all 18 question cards plus a page to make your own, a step-by-step sheet, the two Claude Code skills behind every clip, cameo prompts for any star, and a cost sheet |
 | 22 | [Sector GP Unity Kit](22-sector-gp-unity/) | The F1 game I built for my laptop with AI | The full Unity project (20 drivers, 10 teams, 24 circuits, damage that changes how the car drives) and the three prompts that build it on your PC with Claude Code or Codex |
+| 23 | [Skydive: 7 Strange Things](23-skydive-strange-things/) | 7 strange things I gave ChatGPT Skydive to do | What to open and what to say for all seven: tic-tac-toe, rock, paper, scissors, movie charades, football celebrations, the safe words, your face in Excel, and letting it play your game |
 
 ## How to download
 
