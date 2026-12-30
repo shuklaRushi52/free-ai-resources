@@ -5,7 +5,7 @@ No sign-up and no email: open a folder and download the zip.
 
 | # | Giveaway | From the video about | What you get |
 |---|---|---|---|
-| 01 | [Free Video Stack](01-free-video-stack/) | AI video editing with free open-source repos | A Claude skill that sets up and runs 10 free video-editing repos plus FFmpeg when you ask in plain English, with a one-page cheat sheet |
+| 01 | [Free Video Stack](01-free-video-stack/) | AI video editing with free open-source repos | A Claude skill that sets up and runs 10 free video-editing repos plus FFmpeg when you ask in plain English, with my 10 video editing prompts and a one-page cheat sheet |
 | 02 | [Nano Banana 3 Test Kit](02-nano-banana-3-test-kit/) | Testing 9 viral Nano Banana 3 tricks | The 9 prompts from the video with my verdicts, plus an offline player that turns a spectrogram picture into sound |
 | 03 | [Same-Prompt Model Test Kit](03-same-prompt-model-test-kit/) | GPT-6.3 Astra vs Opus 5.5 on the same 4 jobs | The 4 prompts from the video with a judging checklist, plus a receipt calculator that prices every run and keeps the score |
 | 04 | [ChatGPT Skydive Cheat Sheet](04-skydive-cheat-sheet/) | ChatGPT Skydive tested on 3 real jobs | A one-page PDF: do you have it, how to start/stop/take over, weekly hours per plan, privacy, speed, and where each demo is in OpenAI's livestream |
