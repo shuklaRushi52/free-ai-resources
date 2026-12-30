@@ -14,6 +14,8 @@ RobustVideoMatting, IOPaint, Video-Depth-Anything, MediaPipe, rembg) when you as
    - Mac: `~/.claude/skills/`
 3. **Open Claude Code** and type: `set up my free video stack`
 
+The 10 prompts from my video are in [ten-prompts.md](free-video-stack/ten-prompts.md), ready to copy.
+
 Then ask for a job in plain words, for example "transcribe this video", "remove the pauses",
 "clean the voice in this clip" or "blur my background".
 
@@ -21,6 +23,7 @@ Then ask for a job in plain words, for example "transcribe this video", "remove 
 
 | File | What it is |
 |---|---|
+| `ten-prompts.md` | The 10 video editing prompts from the video, word for word, in order |
 | `SKILL.md` | The skill: when Claude uses it, and the plan-first workflow |
 | `reference/install.md` | Install steps for each repo, Windows and Mac |
 | `reference/recipes.md` | The exact command for each job |
